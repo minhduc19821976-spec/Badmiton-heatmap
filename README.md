@@ -16,7 +16,7 @@ giữa hai chân, homography đổi sang tọa độ sân, rồi tạo heatmap.
 # Nội dung
 - footnet.ipynb: code huấn luyện và xử lý video
 - footnet.pt: model đã train
-- labels.csv: nhãn dữ liệu
+- labels.csv: gán nhãn dữ liệu
 
 
 # Cách chạy
